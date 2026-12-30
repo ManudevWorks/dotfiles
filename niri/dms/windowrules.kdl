@@ -1,0 +1,42 @@
+// DMS Window Rules - Managed by Dux Modular Shell
+// Do not edit manually - changes may be overwritten
+
+// @id=wr_1798589499313952853 @name=Brave
+window-rule {
+    match app-id="^brave-browser$"
+    open-floating false
+    open-maximized true
+    open-focused true
+    open-on-workspace "2"
+    default-column-width { proportion 1.0; }
+    default-window-height { proportion 1.0; }
+}
+
+// @id=dms-floating-windows @name=DMS Floating Windows
+window-rule {
+    match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
+    open-floating true
+}
+
+// @id=wr_1798590107207660166 @name=Navegadores
+window-rule {
+    match app-id="^firefox$"
+    open-on-workspace "2"
+}
+
+// @id=wr_1798590107221233577 @name=Terminais
+window-rule {
+    match app-id="^(kitty|Alacritty)$"
+    open-on-workspace "1"
+}
+
+// @id=dms-window-opaque @name=DMS Window Opaque
+window-rule {
+    match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
+    opacity 1.00
+}
+
+layer-rule {
+    match namespace="^dms:niri-overview-spotlight$"
+    focus-on-type-in-overview true
+}
