@@ -8,4 +8,4 @@ This repo contains my personal dotfiles for 2027, which is still being built! It
 - Kitty
 - Fastfetch
 
-![Worskapce screenshot](./assets/screenshot.png)
+![Worskapce screenshot](./screenshots/screenshot.png)
